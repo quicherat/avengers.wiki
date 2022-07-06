@@ -11,5 +11,5 @@ Rescatar al mundo de la tiranía, el abuso, la corrupción.
 3. Implantar la seguridad social universal
 4. Asegurar **iguales oportunidades para todo**
 
-Para cualquier consulta Contacto
+Para cualquier consulta [Contacto](Contact)
 
